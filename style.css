@@ -21,3 +21,7 @@ li{
     text-decoration:underline;
     color: #93C5FD;
 }
+img{
+    border:3px solid transparent;
+    border-color: rgb(13, 21, 173);
+}
